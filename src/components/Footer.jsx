@@ -159,6 +159,12 @@ const Footer = () => {
               >
                 <span className="relative z-10">Contact Us</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
+                <span
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-56 z-20 rounded-lg bg-gray-800 border border-gray-700 px-3 py-2 text-xs text-gray-200 text-center shadow-lg opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition-opacity duration-300"
+                >
+                  Facing a problem? Send a message to our admin team.
+                </span>
               </Link>
             </div>
             <div className="text-center md:text-right">
